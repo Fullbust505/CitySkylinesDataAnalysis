@@ -8,9 +8,13 @@ st.set_page_config(
 # pages are listed in the order i want people to read them.
 # to add a page: create the file in pages folder and add a st.Page line here.
 pages = [
-    st.Page("pages/home.py", title="Home", icon=":material/home:", default=True),
-    st.Page("pages/overview.py", title="Overview", icon=":material/menu_book:"),
+    st.Page("pages/00_home.py", title="Home", icon=":material/home:", default=True),
+    st.Page("pages/01_overview.py", title="Overview", icon=":material/menu_book:"),
+    st.Page("pages/02_cleaning.py", title="Cleaning", icon=":material/brush:"),
+    st.Page("pages/03_kpi.py", title="KPI", icon=":material/bar_chart:"),
+    st.Page("pages/04_analysis.py", title="Analysis", icon=":material/insights:"),
 ]
+# icons are from https://fonts.google.com/icons?icon.set=Material+Symbols
 
 nav = st.navigation(pages)
 

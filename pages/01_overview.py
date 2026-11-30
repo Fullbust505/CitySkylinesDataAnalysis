@@ -59,6 +59,6 @@ st.write(
     "ranges, or even countries."
 )
 
-st.success("Let's answer all these questions through this analysis !")
+st.write("Let's answer all these questions through this analysis !")
 
-page_footer(prev_page=("pages/home.py", "Home"))
+page_footer(prev_page=("pages/00_home.py", "Home"), next_page=("pages/02_cleaning.py", "Cleaning"))

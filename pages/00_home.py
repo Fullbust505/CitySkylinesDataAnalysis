@@ -31,7 +31,19 @@ st.write(
 )
 
 with st.container(border=True):
-    st.page_link("pages/overview.py", label="**Overview**", icon=":material/menu_book:")
+    st.page_link("pages/01_overview.py", label="**Overview**", icon=":material/menu_book:")
     st.caption("What the game is, where the data comes from, and what we are looking for.")
 
-page_footer(next_page=("pages/overview.py", "Overview"))
+with st.container(border=True):
+    st.page_link("pages/02_cleaning.py", label="**Cleaning**", icon=":material/brush:")
+    st.caption("How the raw data was cleaned and prepared for the analysis.")
+
+with st.container(border=True):
+    st.page_link("pages/03_kpi.py", label="**KPI**", icon=":material/bar_chart:")
+    st.caption("Who plays, what they decide, and how the city stats behave.")
+
+with st.container(border=True):
+    st.page_link("pages/04_analysis.py", label="**Analysis**", icon=":material/insights:")
+    st.caption("Digging deeper into the players' decisions.")
+
+page_footer(next_page=("pages/01_overview.py", "Overview"))
