@@ -13,6 +13,7 @@ pages = [
     st.Page("pages/02_cleaning.py", title="Cleaning", icon=":material/brush:"),
     st.Page("pages/03_kpi.py", title="KPI", icon=":material/bar_chart:"),
     st.Page("pages/04_analysis.py", title="Analysis", icon=":material/insights:"),
+    st.Page("pages/05_conclusion.py", title="Conclusion", icon=":material/flag:"),
 ]
 # icons are from https://fonts.google.com/icons?icon.set=Material+Symbols
 

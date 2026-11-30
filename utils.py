@@ -9,6 +9,8 @@ SHEET_NAME = "Skylines_GameData_clean"
 # fast copy of the excel, created automatically the first time (reading excel takes ~30s, this takes <1s)
 PICKLE_PATH = "./data/Skylines_GameData_clean.pkl"
 MAP_PATH = "./variable_map.json"
+BLUE = "#1f77b4"
+RED = "#d62728"
 
 
 @st.cache_data(show_spinner="Loading game data...")

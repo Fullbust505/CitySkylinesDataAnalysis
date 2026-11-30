@@ -46,4 +46,8 @@ with st.container(border=True):
     st.page_link("pages/04_analysis.py", label="**Analysis**", icon=":material/insights:")
     st.caption("Digging deeper into the players' decisions.")
 
+with st.container(border=True):
+    st.page_link("pages/05_conclusion.py", label="**Conclusion**", icon=":material/flag:")
+    st.caption("What we learned, and what a better dataset could tell us.")
+
 page_footer(next_page=("pages/01_overview.py", "Overview"))

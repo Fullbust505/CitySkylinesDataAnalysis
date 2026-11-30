@@ -2,7 +2,7 @@ import altair as alt
 import pandas as pd
 import streamlit as st
 
-from utils import AGE_ORDER, STATS, decode, load_data, page_footer
+from utils import AGE_ORDER, STATS, decode, load_data, page_footer, BLUE
 
 st.title(":material/bar_chart: KPI")
 
@@ -10,8 +10,6 @@ st.write(
     "Before digging into the decisions themselves, let's get a feel for the data : who plays, "
     "what they decide, and how the six city stats behave. Hover any chart to see the exact numbers."
 )
-
-BLUE = "#1f77b4"
 
 df = load_data()
 
